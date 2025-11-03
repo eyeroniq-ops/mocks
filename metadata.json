@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Mockup Generator",
+  "description": "An application to apply a logo to a mockup, extract the logo's color palette, and apply those colors to elements of the mockup.",
+  "requestFramePermissions": []
+}
